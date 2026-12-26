@@ -36,6 +36,10 @@ def valor(token, v):
         raise Erro(f"token desconhecido: {token}")
     tipo = TOKENS[token][2]
     if tipo == "cor":
+        # o navegador mede cores como rgb(); só as opacas são aceitas
+        m = isinstance(v, str) and re.fullmatch(r"rgba?\(\s*(\d{1,3})\s*,\s*(\d{1,3})\s*,\s*(\d{1,3})\s*(?:,\s*1(?:\.0+)?\s*)?\)", v.strip())
+        if m and all(int(x) <= 255 for x in m.groups()):
+            return "#%02X%02X%02X" % tuple(int(x) for x in m.groups())
         if isinstance(v, str) and re.fullmatch(r"#[0-9a-fA-F]{6}", v):
             return v.upper()
         raise Erro(f"{token}: use cor opaca no formato #RRGGBB")
