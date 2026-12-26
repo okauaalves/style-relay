@@ -41,6 +41,13 @@ class Teste(unittest.TestCase):
         with self.assertRaises(relay.Erro):
             relay.validar(s)
 
+    def test_cor_medida_no_navegador(self):
+        self.assertEqual(relay.valor("color.action", "rgb(20, 81, 75)"), "#14514B")
+        self.assertEqual(relay.valor("color.action", "rgba(20, 81, 75, 1)"), "#14514B")
+        for ruim in ("rgba(20, 81, 75, 0.5)", "rgb(300, 0, 0)"):
+            with self.assertRaises(relay.Erro):
+                relay.valor("color.action", ruim)
+
     def test_temas_tem_contraste(self):
         for nome in relay.TEMAS:
             self.assertEqual(relay.avisos(relay.combinar(nome)), [], nome)
