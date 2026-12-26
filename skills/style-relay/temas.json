@@ -1,0 +1,7 @@
+{"version":1,"temas":{
+"Liquid Glass":{"bg":"#142943","surface":"#192D46","ink":"#F6FAFF","accent":"#94FFE0","onAccent":"#102C30","font":"system-ui","radius":26,"blur":24},
+"Midnight":{"bg":"#090A12","surface":"#171928","ink":"#FAFAFF","accent":"#B7B2FF","onAccent":"#161337","font":"Arial","radius":12,"blur":0},
+"Editorial":{"bg":"#E9E1D6","surface":"#FFFCF4","ink":"#282219","accent":"#863923","onAccent":"#FFFFFF","font":"Georgia","radius":2,"blur":0},
+"Minimal":{"bg":"#EAEFF2","surface":"#FFFFFF","ink":"#122434","accent":"#14514B","onAccent":"#FFFFFF","font":"system-ui","radius":8,"blur":0},
+"Brutalist":{"bg":"#FFE948","surface":"#FFFFFF","ink":"#111111","accent":"#242424","onAccent":"#FFFFFF","font":"monospace","radius":0,"blur":0},
+"Soft Clay":{"bg":"#DDD7EF","surface":"#F9F5FF","ink":"#3F3054","accent":"#694498","onAccent":"#FFFFFF","font":"Trebuchet MS","radius":34,"blur":0}}}
