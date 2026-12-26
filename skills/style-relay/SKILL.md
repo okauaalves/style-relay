@@ -39,4 +39,4 @@ Para cada divergência, diga se foi intencional ou erro.
 
 ## Limites
 
-Só cores opacas `#RRGGBB` e medidas em px. Efeitos complexos precisam de revisão manual. O contraste é calculado sobre cores sólidas; em vidro, confira o fundo composto.
+Só cores opacas, em `#RRGGBB` ou `rgb()`, e medidas em px. Efeitos complexos precisam de revisão manual. O contraste é calculado sobre cores sólidas; em vidro, confira o fundo composto.
